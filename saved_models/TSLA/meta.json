@@ -1,0 +1,22 @@
+{
+  "ticker": "TSLA",
+  "n_features": 10,
+  "available_cols": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "RSI_14",
+    "MACD_12_26_9",
+    "EMA_20",
+    "ATRr_14",
+    "Log_Return"
+  ],
+  "lookback": 60,
+  "model": "StocsAI Neural Engine v3.0",
+  "trained_at": 1780121788.0133042,
+  "epochs_run": 20,
+  "best_val_loss": 0.008998,
+  "directional_accuracy": 52.7
+}

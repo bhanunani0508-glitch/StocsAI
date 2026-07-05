@@ -1,0 +1,10 @@
+# PyTorch installed separately: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu126
+numpy
+pandas
+yfinance
+pandas-ta
+plotly
+scikit-learn
+fastapi
+uvicorn[standard]
+psutil
